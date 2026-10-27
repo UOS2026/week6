@@ -1,0 +1,67 @@
+{
+ "s3_awc_tf1.0": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.01,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000,
+  "TEACHER_FORCING_RATIO": 1.0
+ },
+ "s3_awc_tf0.75": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.01,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000,
+  "TEACHER_FORCING_RATIO": 0.75
+ },
+ "s3_awc_lr2e-3": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.002,
+  "WEIGHT_DECAY": 0.01,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s3_awc_lr1.5e-3": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.0015,
+  "WEIGHT_DECAY": 0.01,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s3_awc_wd0.003": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.003,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s3_awc_wd0.02": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.02,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s3_awc_warm10k": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.01,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 10000
+ }
+}

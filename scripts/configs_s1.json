@@ -1,0 +1,18 @@
+{
+ "s1_sgd0.01_tf0.5":          {"N_ITERS": 300000, "EVAL_EVERY": 5000},
+ "s1_sgd0.03_tf0.5":          {"N_ITERS": 300000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.03},
+ "s1_sgd0.1_tf0.5":           {"N_ITERS": 300000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.1},
+ "s1_sgd0.01_mom0.9_tf0.5":   {"N_ITERS": 300000, "EVAL_EVERY": 5000, "MOMENTUM": 0.9},
+ "s1_sgd0.03_cos_tf0.5":      {"N_ITERS": 300000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.03, "LR_SCHEDULE": "cosine"},
+ "s1_sgd0.01_tf0.0":          {"N_ITERS": 300000, "EVAL_EVERY": 5000, "TEACHER_FORCING_RATIO": 0.0},
+ "s1_sgd0.01_tf0.25":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "TEACHER_FORCING_RATIO": 0.25},
+ "s1_sgd0.01_tf0.75":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "TEACHER_FORCING_RATIO": 0.75},
+ "s1_sgd0.01_tf1.0":          {"N_ITERS": 300000, "EVAL_EVERY": 5000, "TEACHER_FORCING_RATIO": 1.0},
+ "s1_adam1e-3_tf0.5":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.001},
+ "s1_adam3e-4_tf0.5":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003},
+ "s1_adam1e-4_tf0.5":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0001},
+ "s1_adam3e-4_cos_tf0.5":     {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003, "LR_SCHEDULE": "cosine", "WARMUP_ITERS": 2000},
+ "s1_adam3e-4_tf0.0":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003, "TEACHER_FORCING_RATIO": 0.0},
+ "s1_adam3e-4_tf1.0":         {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003, "TEACHER_FORCING_RATIO": 1.0},
+ "s1_adamw1e-3_wd0.01_tf0.5": {"N_ITERS": 300000, "EVAL_EVERY": 5000, "OPTIMIZER": "adamw", "LEARNING_RATE": 0.001, "WEIGHT_DECAY": 0.01}
+}

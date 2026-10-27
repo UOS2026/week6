@@ -1,0 +1,65 @@
+{
+ "s4_wd0.02_lr1.5e-3": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.0015,
+  "WEIGHT_DECAY": 0.02,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s4_wd0.03": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.03,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s4_wd0.05": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.05,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s4_wd0.02_400k": {
+  "N_ITERS": 400000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.02,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s4_wd0.02_lr2e-3": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.002,
+  "WEIGHT_DECAY": 0.02,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ },
+ "s4_wd0.02_warm10k": {
+  "N_ITERS": 300000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.001,
+  "WEIGHT_DECAY": 0.02,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 10000
+ },
+ "s4_wd0.02_lr1.5e-3_400k": {
+  "N_ITERS": 400000,
+  "EVAL_EVERY": 5000,
+  "OPTIMIZER": "adamw",
+  "LEARNING_RATE": 0.0015,
+  "WEIGHT_DECAY": 0.02,
+  "LR_SCHEDULE": "cosine",
+  "WARMUP_ITERS": 2000
+ }
+}

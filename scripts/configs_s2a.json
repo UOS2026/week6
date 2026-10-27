@@ -1,0 +1,8 @@
+{
+ "s2_sgd0.03_500k":            {"N_ITERS": 500000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.03},
+ "s2_sgd0.1_500k":             {"N_ITERS": 500000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.1},
+ "s2_sgd0.01_mom0.9_500k":     {"N_ITERS": 500000, "EVAL_EVERY": 5000, "MOMENTUM": 0.9},
+ "s2_adamw1e-3_wd0.01_500k":   {"N_ITERS": 500000, "EVAL_EVERY": 5000, "OPTIMIZER": "adamw", "LEARNING_RATE": 0.001, "WEIGHT_DECAY": 0.01},
+ "s2_adam3e-4_cos_500k":       {"N_ITERS": 500000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003, "LR_SCHEDULE": "cosine", "WARMUP_ITERS": 2000},
+ "s2_sgd0.1_cos_500k":         {"N_ITERS": 500000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.1, "LR_SCHEDULE": "cosine"}
+}

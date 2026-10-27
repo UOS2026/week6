@@ -1,0 +1,8 @@
+{
+ "bench_gpu_a": {"N_ITERS": 5000, "EVAL_EVERY": 5000},
+ "bench_gpu_b": {"N_ITERS": 5000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003},
+ "bench_gpu_c": {"N_ITERS": 5000, "EVAL_EVERY": 5000, "LEARNING_RATE": 0.03},
+ "bench_gpu_d": {"N_ITERS": 5000, "EVAL_EVERY": 5000, "TEACHER_FORCING_RATIO": 1.0},
+ "bench_cpu_a": {"N_ITERS": 5000, "EVAL_EVERY": 5000, "_cpu": true},
+ "bench_cpu_b": {"N_ITERS": 5000, "EVAL_EVERY": 5000, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003, "_cpu": true}
+}

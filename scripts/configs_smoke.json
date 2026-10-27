@@ -1,0 +1,4 @@
+{
+ "smoke_sgd":  {"N_ITERS": 3000, "EVAL_EVERY": 1500, "PRINT_EVERY": 500},
+ "smoke_adam": {"N_ITERS": 3000, "EVAL_EVERY": 1500, "PRINT_EVERY": 500, "OPTIMIZER": "adam", "LEARNING_RATE": 0.0003, "LR_SCHEDULE": "cosine", "WARMUP_ITERS": 500}
+}
